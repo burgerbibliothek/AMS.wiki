@@ -32,3 +32,5 @@ php artisan migrate
 php artisan make:filament-user
 ```
 8. Login to the system with your created user under https://[your hostname]/ams
+
+> See also https://laravel.com/framework/docs/deployment for further deployment instructions.
