@@ -22,7 +22,7 @@ cp .env.example .env
 ```bash
 php artisan key:generate
 ```
-5. Add the allowed domains for which users can be registerd in the .env file
+5. Add the allowed domain for which users can be registerd (see step 8) in the .env file
 ```
 USER_ALLOWEDDOMAIN="example.tld"
 ```
