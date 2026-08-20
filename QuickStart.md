@@ -23,12 +23,12 @@ composer install
 php artisan key:generate
 ```
 5. Enter the details of your database connection in the .env file. Further possible database configuration options can be found in the official Laravel [documentation](https://laravel.com/docs/11.x/installation#databases-and-migrations).
-6. Initialize the database using the command 
+6. Initialize the database using the following command:
 ```bash
 php artisan migrate
-```.
-7. Create a user via the following command 
 ```
+7. Create a user via the following command 
+```bash
 php artisan make:filament-user
 ```
 8. Login to the system with your created user under https://[your hostname]/ams
