@@ -10,13 +10,13 @@ AMS needs the following to run:
 ```bash
 git clone https://github.com/burgerbibliothek/AMS /path/to/desired/directory
 ```
-2. Make a copy of the .env.example named .env file in the root directory 
-```bash
-cp .env.example .env
-```
-3. Install the dependencies with composer
+2. Install the dependencies with composer
 ```bash
 composer install
+```
+3. Make a copy of the .env.example named .env file in the root directory 
+```bash
+cp .env.example .env
 ```
 4. Generate the app key via the command 
 ```bash
