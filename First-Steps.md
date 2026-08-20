@@ -1,0 +1,8 @@
+In this guide you find instructions for the first steps when you freshly [installed](https://github.com/burgerbibliothek/AMS/wiki/QuickStart) AMS.
+1. Go to Settings > Minter and add a new minter by clicking the button “Create Minter”. <img alt="Bildschirmfoto am 2026-08-20 um 16 20 31" src="https://github.com/user-attachments/assets/0fb8e05a-bbf9-45a3-bde2-b04b7d588f6e" />
+2. Create your minter by filling out the form with your desired settings and clicking the button “Create” <img alt="Bildschirmfoto am 2026-08-20 um 16 22 45" src="https://github.com/user-attachments/assets/4d038e3e-6139-4824-b4a9-a1c01c3951c7" />
+3. Go to Settings > NAAN and add a new NAAN by clicking the button “Create NAAN” <img alt="Bildschirmfoto am 2026-08-20 um 16 25 39" src="https://github.com/user-attachments/assets/350ccb3a-bc84-407a-90b3-555e5c004fdf" />
+4. Create your NAAN by filling out the form with your desired settings and clicking the button “Create” <img alt="Bildschirmfoto am 2026-08-20 um 16 28 01" src="https://github.com/user-attachments/assets/82cc2ee3-3e1e-4447-82ce-bf97aa023920" />
+5. You now are ready to mint your ARKs. Go to ARKs and click on the button “Create ARK” <img alt="Bildschirmfoto am 2026-08-20 um 16 31 55" src="https://github.com/user-attachments/assets/ee5e5107-7a36-46ec-a8bc-f68bd7d71483" />
+6. Fill out the form with the required fields and click the button “Create” <img alt="Bildschirmfoto am 2026-08-20 um 16 35 55" src="https://github.com/user-attachments/assets/3056bdc6-9c65-4a62-b298-37bb47d085de" />
+7. Afterwards the page reloads and you can see yout freshly minted ARK <img alt="Bildschirmfoto am 2026-08-20 um 16 36 04" src="https://github.com/user-attachments/assets/3a60eb73-5603-4f1d-b3e3-85d7f1e7fe06" />
