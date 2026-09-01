@@ -11,7 +11,3 @@ Metadata in the [Electronic Resource Citation (ERC)](https://www.dublincore.org/
 
 ## HTTP Status Code
 An HTTP status code that is recorded in the system under HTTP status codes (example value: 410).
-
-
-
-Translated with [DeepL.com](https://www.deepl.com/?utm_campaign=product&utm_source=web_translator&utm_medium=web&utm_content=copy_free_translation) (free version)
