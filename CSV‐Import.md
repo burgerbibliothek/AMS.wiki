@@ -12,3 +12,33 @@ Metadata in the [Electronic Resource Citation (ERC)](https://www.dublincore.org/
 
 ## HTTP Status Code
 An [HTTP status code](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status) that is recorded in the system under HTTP status codes (example value: `410`).
+
+# Metadata merge strategy
+Choose a "Metadata merge strategy" to determine how the data from the metadata column will be imported. 
+
+## Keep
+Everything is kept. New values are added to the existing ones.
+
+Existing metadata:
+```
+erc: 
+who: Burgerbibliothek Bern
+what: Test
+```
+
+Metadata to import:
+```
+erc: 
+what: Example
+note: Hello World!
+```
+
+Merged metadata using keep strategy:
+```
+erc: 
+who: Burgerbibliothek Bern
+what: Test; Example
+note: Hello World!
+```
+
+
