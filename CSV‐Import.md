@@ -41,4 +41,50 @@ what: Test; Example
 note: Hello World!
 ```
 
+## Overwrite
+Existing values get overwritten, new values are added
+
+Existing metadata:
+```
+erc: 
+who: Burgerbibliothek Bern
+what: Test
+```
+
+Metadata to import:
+```
+erc: 
+what: Example
+note: Hello World!
+```
+
+Merged metadata using overwrite strategy:
+```
+erc: 
+who: Burgerbibliothek Bern
+what: Example
+note: Hello World!
+```
+
+## Substitute
+Existing metadata:
+```
+erc: 
+who: Burgerbibliothek Bern
+what: Test
+```
+
+Metadata to import:
+```
+erc: 
+what: Example
+note: Hello World!
+```
+
+Merged metadata using substitute strategy:
+```
+erc: 
+what: Example
+note: Hello World!
+```
 
