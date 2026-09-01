@@ -88,3 +88,8 @@ what: Example
 note: Hello World!
 ```
 
+## Option "Skip entries with existing URIs"
+If this option is selected and the ARK field is empty, the import row will be skipped, if the URI is already existent in a record.
+
+
+
