@@ -42,3 +42,5 @@ php artisan make:filament-user
 9. Login to the system with your created user under https://[your hostname]/ams
 
 > See also https://laravel.com/framework/docs/deployment for further deployment instructions.
+
+For a short introduction to the system see [first steps](https://github.com/burgerbibliothek/AMS/wiki/First-Steps).
